@@ -1,0 +1,13 @@
+We need a function that will decode the bit code that is given by rom
+and execute the shit out of it.
+( That will be like 1k lines of code for 16 upcodes and 8 registeres )
+
+Also there are some shinanigens with address bus and data bus transfering
+different types of data:
+
+Address Bus stores Address
+Data Bus stores Instruction
+
+That will be a problem when I would need Data bus to transfer address from RAM
+to registeres and vice-versa
+
